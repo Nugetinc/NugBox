@@ -6,7 +6,40 @@
     "headerURL": "https://oyster.ignimgs.com/wordpress/stg.ign.com/2013/04/BB-SG-S5-Retouch.jpg",
     "website": "https://nugbox.github.io",
     "tintColor": "#F54F32",
-    "featuredApps": [],
-    "apps": [],
+    "featuredApps": [
+        "com.turner.mixelrush"
+    ],
+    "apps": [
+        {
+            "name": "Mixels Rush",
+            "bundleIdentifier": "com.turner.mixelrush",
+            "developerName": "Heavy Boat",
+            "subtitle": "Use awesome new Mixels and make crazy combinations to beat the annoying Nixels in Mixels Rush!",
+             "localizedDescription": "OUTRUN THE NIXELSTORM\nMajor Nixel has unleashed a Nixelstorm of epic proportions. Help the heroic Mixels overcome obstacles and stay ahead of the storm by combining powers and using special items.\n\nSTARRING A WHOLE MESS OF MIXELS\nMeet brand-new Mixel characters from tribes both new and old, including the Frosticons, Klinkers, Orbitons, Glowkies, Lixers, Infernites, Munchos, Glorp Corp and Weldos.\n\nMAXIMUM MIXES\nMake Mixels even more powerful by mixing them together, or combine three Mixels from the same tribe to create an unstoppable Max!\n\nDon't let the naughty Nixels win. Hit the ground running with MIXELS RUSH!",
+            "iconURL": "https://static.wikia.nocookie.net/mixels/images/3/3d/GameIcon_221.png/revision/latest?cb=20250410181517",
+            "tintColor": "#E39004",
+            "screenshotURLs": [
+                "https://static.wikia.nocookie.net/mixels/images/f/f0/Mixels_Rush_Launch1.png/revision/latest?cb=20250319020238",
+                "https://static.wikia.nocookie.net/mixels/images/4/48/Mixels_Rush_Launch2.png/revision/latest?cb=20250319062333",
+                "https://static.wikia.nocookie.net/mixels/images/2/2f/Mixels_Rush_Launch3.png/revision/latest?cb=20250319020240",
+                "https://static.wikia.nocookie.net/mixels/images/c/c0/Mixels_Rush_Launch4.png/revision/latest?cb=20250319020239",
+                "https://static.wikia.nocookie.net/mixels/images/5/55/Mixels_Rush_Launch5.png/revision/latest?cb=20250319020239",
+                "https://static.wikia.nocookie.net/mixels/images/d/d5/Mixels_Rush_Launch6.png/revision/latest?cb=20250320112246",
+                "https://static.wikia.nocookie.net/mixels/images/c/c0/Mixels_Rush_Launch4.png/revision/latest?cb=20250319020239"
+            ],
+            "versions": [
+                {
+                    "version": "1.1",
+                    "date": "2015-10-1",
+                    "localizedDescription": "This app has been updated by Apple to display the Apple Watch icon.\n\n- Now you can play as 9 new Mixels from 3 different tribes: the ever-hungry Munchos, the construction-happy Weldos, and the super goopy Glorp Corp!\n- Combine the new Mixels into 3 brand-new Maxes for maximum rush power!\n- Explore a new story line that spans 3 new lands!\n- Collect new codes and cards spotlighting the new characters!",
+                    "downloadURL": "https://pixeldrain.com/api/file/KLUw6q2r?download",
+                    "size": 79753949,
+                    "minOSVersion": "7.3",
+                    "maxOSVersion": "17.0"
+                }
+            ],
+            "appPermissions": {}
+        }
+    ],
     "news": []
 }

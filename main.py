@@ -5,6 +5,7 @@ import json
 class TrollAppsEditor(ctk.CTk):
     def __init__(self):
         super().__init__()
+        self.entries = {}  # store your entries after initializing the Tk base class
         ctk.set_appearance_mode("System")
         ctk.set_default_color_theme("blue")
         self.title("TrollApps JSON Editor")
@@ -22,6 +23,7 @@ class TrollAppsEditor(ctk.CTk):
             "news": []
         }
         self.create_widgets()
+
 
     def create_widgets(self):
         self.tabview = ctk.CTkTabview(self)
@@ -57,6 +59,7 @@ class TrollAppsEditor(ctk.CTk):
         entry = ctk.CTkEntry(frame)
         entry.pack(side="left", fill="x", expand=True)
         entry.bind("<KeyRelease>", lambda e, k=key, ent=entry: self.update_json(k, ent.get()))
+        self.entries[key] = entry  # store entry for later
 
     def update_json(self, key, value):
         self.json_data[key] = value
@@ -160,21 +163,23 @@ class TrollAppsEditor(ctk.CTk):
 
         ctk.CTkButton(win, text="Save", command=save_versions).pack(pady=5)
 
-    def refresh_apps(self):
-        self.apps_listbox.delete("1.0", "end")
-        for i, app in enumerate(self.json_data["apps"]):
-            self.apps_listbox.insert("end", f"{i}: {app['name']}\n")
-
     def load_json(self):
         file_path = filedialog.askopenfilename(filetypes=[("JSON Files", "*.json")])
         if file_path:
             try:
                 with open(file_path, "r") as f:
                     self.json_data = json.load(f)
+                
+                # Update GUI entries
+                for key, entry in self.entries.items():
+                    entry.delete(0, "end")
+                    entry.insert(0, self.json_data.get(key, ""))
+                
                 self.refresh_apps()
                 messagebox.showinfo("Loaded", "JSON loaded successfully!")
             except json.JSONDecodeError as e:
                 messagebox.showerror("Invalid JSON", f"Failed to load file:\n{e}")
+
 
 
     def save_json(self):
